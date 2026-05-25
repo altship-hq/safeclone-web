@@ -436,7 +436,7 @@
     /* ── What we check ──────────────────────────────────────── */
     .checks-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 24px;
     }
     @media (max-width: 820px) { .checks-grid { grid-template-columns: 1fr; } }
@@ -710,7 +710,7 @@
         </div>
         <div class="hero-stats">
           <div class="stat-item">
-            <div class="stat-num">3</div>
+            <div class="stat-num">4</div>
             <div class="stat-label">Scanners in parallel</div>
           </div>
           <div class="stat-item">
@@ -820,8 +820,8 @@
   <div class="container">
     <div class="section-header center reveal">
       <span class="section-label">What we check</span>
-      <h2 class="section-title">Three scanners, <span class="gradient-text">one command</span></h2>
-      <p class="section-subtitle">Every scan runs all three checks simultaneously so you get a complete picture in one go.</p>
+      <h2 class="section-title">Four scanners, <span class="gradient-text">one command</span></h2>
+      <p class="section-subtitle">Every scan runs all four checks simultaneously so you get a complete picture in one go.</p>
     </div>
 
     <div class="checks-grid">
@@ -871,6 +871,24 @@
           <span class="tag tag-violet">base64</span>
           <span class="tag tag-violet">rm -rf</span>
           <span class="tag tag-violet">process.env</span>
+        </div>
+      </div>
+
+      <div class="check-card reveal" style="transition-delay:0.32s">
+        <div class="check-icon" style="background:#fef9c3;color:#ca8a04">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z"/>
+            <path d="M12 8v4M12 16h.01"/>
+          </svg>
+        </div>
+        <h3>AI prompt injection</h3>
+        <p>Scans all markdown files for hidden instructions designed to hijack AI coding assistants — Copilot, Cursor, Claude — when they read the repo. Priority targets include <code style="font-family:var(--mono);font-size:12px;color:#ca8a04;background:#fef9c3;padding:1px 5px;border-radius:4px">CLAUDE.md</code>, <code style="font-family:var(--mono);font-size:12px;color:#ca8a04;background:#fef9c3;padding:1px 5px;border-radius:4px">.cursorrules</code>, and <code style="font-family:var(--mono);font-size:12px;color:#ca8a04;background:#fef9c3;padding:1px 5px;border-radius:4px">AGENTS.md</code>.</p>
+        <div class="tags">
+          <span class="tag tag-amber">CLAUDE.md</span>
+          <span class="tag tag-amber">.cursorrules</span>
+          <span class="tag tag-amber">AGENTS.md</span>
+          <span class="tag tag-amber">ignore previous instructions</span>
+          <span class="tag tag-amber">system prompt override</span>
         </div>
       </div>
     </div>
